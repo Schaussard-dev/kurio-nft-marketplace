@@ -194,7 +194,7 @@ Resultado:
 - **Repositório:**
   - `package-lock.json` versionado.
   - Nenhum token no histórico inteiro (padrões `figd_`, `ghp_`, `AKIA`, `sk-`, `xox`, `FIGMA_TOKEN=valor`); `.env.local` nunca foi commitado; só `.env.development` e `.env.example`, ambos sem segredos.
-  - `.gitignore` coerente; `.superpowers/` se ignora sozinho.
+  - `.gitignore` coerente.
 
 ## Correções (pacote aprovado)
 
@@ -225,7 +225,7 @@ Cada correção de comportamento tem um teste que falhou antes e passou depois. 
 
 ## Varredura final (revisões independentes)
 
-Três revisões independentes, uma por agente: código (`102d66c..2f96209` mais o código inteiro), responsividade (26 tamanhos de tela de 320 a 2560 px, celular deitado, zoom de 200% e 400%, espaçamento de texto da WCAG 1.4.12, troca de orientação, conteúdo extremo) e fidelidade ao Figma (15 frames: geometria, cores, raios, alturas de linha, textos). Resultado: nenhum item eliminatório; 1 S1 e 4 S2 de responsividade; 2 S2 de Figma; 2 achados importantes de código.
+Três revisões independentes: código (`102d66c..2f96209` mais o código inteiro), responsividade (26 tamanhos de tela de 320 a 2560 px, celular deitado, zoom de 200% e 400%, espaçamento de texto da WCAG 1.4.12, troca de orientação, conteúdo extremo) e fidelidade ao Figma (15 frames: geometria, cores, raios, alturas de linha, textos). Resultado: nenhum item eliminatório; 1 S1 e 4 S2 de responsividade; 2 S2 de Figma; 2 achados importantes de código.
 
 | Grupo | Achados | Status |
 |---|---|---|

@@ -5,11 +5,11 @@
 **Base:** `main` = `feat/kurio-app` = `102d66c` (CI verde, deploy https://kurio-schaussard.vercel.app).
 
 **Fontes da verdade:**
-- Enunciado §1–§12: cópia local em `.superpowers/sdd/2026-11-11-kurio-nft-marketplace/qa-tools/challenge.md`.
+- Enunciado §1–§12.
 - Figma `Ff0SksUi7UFtPWUO8kyNtw`:
   - PNGs em `design/figma-exports/{Desktop,Mobile}` (desktop 2880 px = 1440 @2x; mobile 828 px = 414 @2x).
   - Para dúvidas de medida, cor ou texto, abrir o arquivo no Figma pelo Chrome.
-- Spec `docs/superpowers/specs/2026-11-11-kurio-nft-marketplace-design.md`, `README.md`, `ARCHITECTURE.md`.
+- Spec, `README.md`, `ARCHITECTURE.md`.
 - Relatórios anteriores: `docs/qa/relatorio-testes-exploratorios.md` (QA-01…QA-21).
 
 ## Por que coisas passaram antes (e como este plano evita)
@@ -253,7 +253,7 @@ A rodada 2 mudou o Início (o banner agora renderiza 3 slides no mobile).
    - `.gitignore` coerente.
 
 ### F12 — Revisão de código final (precisa do aval do usuário)
-Revisão independente do diff desde a revisão final anterior (commits de QA e mobile) e varredura de pontos frágeis (handlers do mock, hub de tempo real, checkout). Proposta: um revisor subagente no modelo mais capaz. Só roda com o aval do usuário.
+Revisão independente do diff desde a revisão final anterior (commits de QA e mobile) e varredura de pontos frágeis (handlers do mock, hub de tempo real, checkout). Só roda com o aval do usuário.
 
 ## Ordem, pausas e saída
 1. F0 → F1 → F2 → F3: **pausa** com resumo dos achados (o bloco visual é o de maior peso).
